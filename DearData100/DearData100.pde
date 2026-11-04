@@ -11,7 +11,7 @@ void setup() {
   text("My App Usage", 30, 40);
 
   textSize(14);
-  text("26 October - 2 November 2026", 30, 65);
+  text("26 October - 3 November 2026", 30, 65);
   text(usage.getRowCount() + " observations | Bar length shows minutes",
        30, 90);
 
@@ -22,7 +22,7 @@ void setup() {
     String app = row.getString("app");
     float minutes = secondsToMinutes(row.getInt("seconds"));
 
-    float y = 120 + i * 13;
+    float y = 120 + i * 12;
 
     fill(30);
     textSize(11);
@@ -30,7 +30,7 @@ void setup() {
 
     fill(60, 140, 210);
     noStroke();
-    rect(260, y, minutes * 2, 11);
+    rect(260, y, minutes * 2, 9);
 
     fill(30);
     text(nf(minutes, 0, 2), 270 + minutes * 2, y + 10);
