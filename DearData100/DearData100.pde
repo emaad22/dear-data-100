@@ -152,10 +152,10 @@ String shortDate(String d) {
 // Which category an app belongs to (index into categories)
 int categoryOf(String app) {
   String[] social = { "TikTok", "Snapchat", "WhatsApp", "Messages", "Instagram" };
-  String[] entertainment = { "YouTube", "Spotify", "Block Blast!", "Netflix" };
+  String[] entertainment = { "YouTube", "Spotify", "Block Blast!", "Netflix", "ODEON" };
   String[] ai = { "ChatGPT", "Claude" };
-  String[] food = { "Popeyes", "Just Eat", "Uber Eats", "Deliveroo", "Amazon" };
-  String[] money = { "Lloyds", "Revolut", "Santander", "Monzo" };
+  String[] food = { "Popeyes", "Just Eat", "Uber Eats", "Deliveroo", "Amazon", "Vinted", "DealsFinder UK" };
+  String[] money = { "Lloyds", "Revolut", "Santander", "Monzo", "Lucid Trading" };
 
   if (contains(social, app)) return 0;
   if (contains(entertainment, app)) return 1;
